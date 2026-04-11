@@ -1,0 +1,30 @@
+/*button{
+    color: green;
+}*/
+/*
+*{
+    color:green
+}
+h1{
+    color:blue
+}
+.para{
+    color: chartreuse;
+}
+#btn{
+    color: darkred;
+}
+*/
+
+.para{
+    /*font-family: fantasy;*/
+    font-family: "Roboto";
+    /*font-family: "Gravitas One";*/
+    font-size: 25px;
+    font-weight: 500;
+    font-style: italic;
+    line-height: 40px;
+    text-align: center;
+    text-decoration: line-through dotted;
+    text-transform:uppercase;
+}

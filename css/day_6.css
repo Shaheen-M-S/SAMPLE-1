@@ -1,0 +1,39 @@
+/*p{
+    color:red;
+}*/
+/*p{
+    color: rgb(111,69, 200);
+}*/
+p{
+    color: #a1af0f;
+}
+.container{
+    height: 100px;
+    background-color: blue;
+    background-image: url(../download.jfif);
+    /*background-size: cover;*/
+    background-size: contain;
+    /*background-repeat: repeat;*/
+    background-repeat: no-repeat;
+    /*background-position: center;*/
+    background-position: 100px 20px;
+    opacity: 1;
+}
+.box{
+    width: 300px;
+    height: 300px;
+    background-color: red;
+    /*padding: 30px;*/
+    padding-left: 20px;
+    padding-right: 30px;
+    padding-top: 10px;
+    padding-bottom: 40px;
+    border: 5px dashed rgb(190, 25, 152);
+    border-radius: 50px;
+    /*margin: 50px;*/
+    margin-top: 20px;
+    margin-bottom: 50px;
+    margin-left: 80px;
+    margin-right: 120px;
+
+}
